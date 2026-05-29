@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pcapng
+*.pcap
+*.png
+*.log
+.DS_Store
+allowed_output.pcap
+blocked_output.pcap
